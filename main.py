@@ -10,10 +10,10 @@ import os
 
 # The joke works as a sign because it reads like a real facilities notice
 # ("DO NOT ...") and the twist lands in the second sentence: the ghost is
-# not a problem to remove, it is the only one left who knows the password,
+# not a problem to remove, it is the only one left who remembers the password,
 # so the haunting is load-bearing IT infrastructure.
 
-ENTRY = "DO NOT EXORCISE THE GHOST IN RACK 4. HE IS THE ONLY ONE WHO KNOWS THE ROOT PASSWORD."
+ENTRY = "DO NOT EXORCISE THE GHOST IN RACK 4. HE IS THE ONLY ONE WHO REMEMBERS THE ROOT PASSWORD."
 
 OUTPUT_PATH = "/output/entry.txt"
 
